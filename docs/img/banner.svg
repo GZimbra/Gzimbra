@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Zimbra: software engineering, networks, security and automation">
+  <rect width="1200" height="300" rx="16" fill="#111111"/>
+  <rect x="64" y="84" width="8" height="132" rx="4" fill="#F26A1B"/>
+  <text x="104" y="156" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">ZIMBRA</text>
+  <text x="106" y="204" font-family="Consolas,Menlo,monospace" font-size="20" fill="#B8B8B8">C# · Python · Kotlin · networks · security · automation</text>
+  <g stroke="#3A3A3A" stroke-width="3" fill="none">
+    <line x1="880" y1="96" x2="990" y2="150"/>
+    <line x1="880" y1="96" x2="900" y2="220"/>
+    <line x1="990" y1="150" x2="900" y2="220"/>
+    <line x1="990" y1="150" x2="1090" y2="84"/>
+    <line x1="990" y1="150" x2="1080" y2="216"/>
+    <line x1="1090" y1="84" x2="1080" y2="216"/>
+    <line x1="900" y1="220" x2="1080" y2="216"/>
+  </g>
+  <g fill="#1C1C1C" stroke="#B8B8B8" stroke-width="3">
+    <circle cx="880" cy="96" r="14"/>
+    <circle cx="900" cy="220" r="14"/>
+    <circle cx="1090" cy="84" r="14"/>
+    <circle cx="1080" cy="216" r="14"/>
+  </g>
+  <circle cx="990" cy="150" r="22" fill="#F26A1B"/>
+  <circle cx="990" cy="150" r="8" fill="#111111"/>
+</svg>
